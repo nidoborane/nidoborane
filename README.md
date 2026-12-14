@@ -16,5 +16,5 @@ Python · C++ · MATLAB · Fortran · NumPy · Pandas · SciPy · scikit-learn �
 ### Selected Projects
 - **Pursuit-Evasion:** Reinforcement learning for aircraft pursuit-evasion using PPO and JSBSim.
 - **MetaSearch:** Metasearch engine with result aggregation, feature-based ranking, and click logging.
-- **DA5401 Course Project:** Data analytics course project.
+- **Randomized Coordinate Descent:** Implemented Nesterov's randomized coordinate descent for large-scale optimization problems.
 
