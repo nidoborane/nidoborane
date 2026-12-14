@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Varun 
 
-<!--
-**nidoborane/nidoborane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a dual-degree student at **IIT Madras**, pursuing Aerospace Engineering and Data Science.
 
-Here are some ideas to get you started:
+My interests lie in applied machine learning, optimization, probability, and statistical learning, particularly in developing computational methods for decision-making under uncertainty.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+- Reinforcement Learning and Imitation Learning
+- Optimization and Learning-to-Rank
+- Statistical Learning and Applied Machine Learning
+- Simulation and Computational Modelling
+
+### Languages and Tools
+Python · C++ · MATLAB · Fortran · NumPy · Pandas · SciPy · scikit-learn · PyTorch · CVXPY 
+
+### Selected Projects
+- **Pursuit-Evasion:** Reinforcement learning for aircraft pursuit-evasion using PPO and JSBSim.
+- **MetaSearch:** Metasearch engine with result aggregation, feature-based ranking, and click logging.
+- **DA5401 Course Project:** Data analytics course project.
+
