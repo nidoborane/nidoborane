@@ -5,9 +5,9 @@ I'm a dual-degree student at **IIT Madras**, pursuing Aerospace Engineering and 
 My interests lie in applied machine learning, optimization, probability, and statistical learning, particularly in developing computational methods for decision-making under uncertainty.
 
 ### Interests
-- Reinforcement Learning and Imitation Learning
+- Statistical Learning and Machine Learning
+- Reinforcement Learning
 - Optimization and Learning-to-Rank
-- Statistical Learning and Applied Machine Learning
 - Simulation and Computational Modelling
 
 ### Languages and Tools
